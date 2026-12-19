@@ -10,7 +10,7 @@
     "@koa/router": "^15.7.1",
     "koa": "^3.3.0",
     "koa-send": "^5.0.1",
-    "mongoose": "^9.12.1",
+    "mongoose": "^9.12.2",
     "socket.io": "^4.8.4",
     "socket.io-client": "^4.8.4",
     "ts-node": "^10.9.2"
